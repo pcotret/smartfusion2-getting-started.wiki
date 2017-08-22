@@ -1,7 +1,5 @@
-# Wiki homepage
-
 ## Documents
-* [Datasheets](https://bitbucket.org/pcotret/microsemi-tutorial/src/678eb7127a6091689ba2e811935cfbfe04f8e26e/docs/?at=master)
+* [Datasheets](https://github.com/pcotret/smartfusion2-getting-started/tree/master/docs)
 
 ## Tutorials
 * [Blinking LED project](https://bitbucket.org/pcotret/microsemi-tutorial/wiki/Blinking%20LED%20project)

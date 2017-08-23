@@ -1,6 +1,8 @@
 # Description
 A 2-input XOR gate. The output is a green LED.
 
+A clean project is available at: https://github.com/pcotret/smartfusion2-getting-started/tree/master/tutorials/logicgate
+
 # Constraints
 The constraint file for the Microsemi Creative Board is a *.pdc file located in the *constraint/io* subdirectory.
 
